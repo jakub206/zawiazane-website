@@ -1,0 +1,5 @@
+CREATE TYPE "DeliveryMethod" AS ENUM ('HOME_DELIVERY', 'PARCEL_LOCKER');
+
+ALTER TABLE "Order"
+ADD COLUMN "deliveryMethod" "DeliveryMethod" NOT NULL DEFAULT 'HOME_DELIVERY',
+ADD COLUMN "parcelLockerCode" TEXT;
