@@ -13,3 +13,8 @@ Thumbs.db
 .vscode/
 .idea/
 "@ | Set-Content -Path .gitignore -Encoding UTF8
+**/.env
+**/.env.*
+
+**/.env
+**/.env.*
